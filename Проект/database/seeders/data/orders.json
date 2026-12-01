@@ -1,0 +1,312 @@
+[
+  {
+    "number": 1,
+    "date": "2026-04-02",
+    "last_name": "Сидорова",
+    "first_name": "Анна",
+    "middle_name": "Дмитриевна",
+    "items": [
+      {
+        "product": "Кроссовки детские «Звёздочка» экокожа",
+        "manufacturer": "Малыш-Спорт",
+        "size": 20.0,
+        "quantity": 1,
+        "price": 2190.0
+      },
+      {
+        "product": "Сандалии детские «Пчёлка» ортопедические летние",
+        "manufacturer": "Здоровый шаг",
+        "size": 22.0,
+        "quantity": 1,
+        "price": 2790.0
+      }
+    ],
+    "user_login": "asidorova"
+  },
+  {
+    "number": 2,
+    "date": "2026-04-05",
+    "last_name": "Павлова",
+    "first_name": "Елена",
+    "middle_name": "Петровна",
+    "items": [
+      {
+        "product": "Сапоги зимние натуральная кожа",
+        "manufacturer": "Барбари",
+        "size": 36.0,
+        "quantity": 1,
+        "price": 25000.0
+      },
+      {
+        "product": "Босоножки «Песчаный берег» коричневые",
+        "manufacturer": "Стиль и комфорт",
+        "size": 38.0,
+        "quantity": 1,
+        "price": 7500.0
+      }
+    ],
+    "user_login": "epavlova"
+  },
+  {
+    "number": 3,
+    "date": "2026-04-08",
+    "last_name": "Васильева",
+    "first_name": "Ольга",
+    "middle_name": "Игоревна",
+    "items": [
+      {
+        "product": "Сапоги трубы демисезонные замшевые",
+        "manufacturer": "Твой комфорт",
+        "size": 37.0,
+        "quantity": 1,
+        "price": 17000.0
+      },
+      {
+        "product": "Кроссовки летние кожаные",
+        "manufacturer": "Топ-Топ",
+        "size": 37.0,
+        "quantity": 1,
+        "price": 8565.0
+      },
+      {
+        "product": "Кроссовки «Стиль и комфорт»",
+        "manufacturer": "Стиль и комфорт",
+        "size": 35.0,
+        "quantity": 1,
+        "price": 7795.0
+      }
+    ],
+    "user_login": "ovasileva"
+  },
+  {
+    "number": 4,
+    "date": "2026-04-12",
+    "last_name": "Лебедева",
+    "first_name": "Ирина",
+    "middle_name": "Владимировна",
+    "items": [
+      {
+        "product": "Туфли женские натуральная кожа с металлическими вставками",
+        "manufacturer": "Кожевенные традиции",
+        "size": 38.0,
+        "quantity": 1,
+        "price": 7757.0
+      },
+      {
+        "product": "Демисезонные туфли натуральная кожа",
+        "manufacturer": "Модный силуэт",
+        "size": 38.0,
+        "quantity": 1,
+        "price": 12340.0
+      },
+      {
+        "product": "Босоножки женские «Летний бриз»",
+        "manufacturer": "Модный силуэт",
+        "size": 39.0,
+        "quantity": 1,
+        "price": 7130.0
+      },
+      {
+        "product": "Кроссовки кожаные",
+        "manufacturer": "Стиль и комфорт",
+        "size": 36.0,
+        "quantity": 1,
+        "price": 8765.0
+      },
+      {
+        "product": "Сапоги осенние натуральная кожа",
+        "manufacturer": "Барбари",
+        "size": 39.0,
+        "quantity": 1,
+        "price": 15000.0
+      }
+    ],
+    "user_login": "ilebedeva"
+  },
+  {
+    "number": 5,
+    "date": "2026-04-18",
+    "last_name": "Морозов",
+    "first_name": "Сергей",
+    "middle_name": "Павлович",
+    "items": [
+      {
+        "product": "Кроссовки",
+        "manufacturer": "Топ-Топ",
+        "size": 41.0,
+        "quantity": 1,
+        "price": 9567.0
+      },
+      {
+        "product": "Ботинки мужские демисезонные",
+        "manufacturer": "Барбари",
+        "size": 41.0,
+        "quantity": 1,
+        "price": 21500.0
+      },
+      {
+        "product": "Кроссовки «Азимут Бег»",
+        "manufacturer": "Азимут",
+        "size": 39.0,
+        "quantity": 1,
+        "price": 7890.0
+      }
+    ],
+    "user_login": "smorozov"
+  },
+  {
+    "number": 6,
+    "date": "2026-04-22",
+    "last_name": "Михайлова",
+    "first_name": "Татьяна",
+    "middle_name": "Юрьевна",
+    "items": [
+      {
+        "product": "Черные туфли в классическом стиле — база для деловых образов",
+        "manufacturer": "Барбари",
+        "size": 40.0,
+        "quantity": 1,
+        "price": 24569.0
+      },
+      {
+        "product": "Ботинки черные из натуральной кожи",
+        "manufacturer": "Кожевенные традиции",
+        "size": 42.0,
+        "quantity": 1,
+        "price": 14567.0
+      },
+      {
+        "product": "Ботинки зимние классические",
+        "manufacturer": "Барбари",
+        "size": 41.0,
+        "quantity": 1,
+        "price": 15670.0
+      }
+    ],
+    "user_login": "tmikhailova"
+  },
+  {
+    "number": 7,
+    "date": "2026-04-25",
+    "last_name": "Алексеев",
+    "first_name": "Артём",
+    "middle_name": "Евгеньевич",
+    "items": [
+      {
+        "product": "Сапожки детские «Принцесса» кожаные",
+        "manufacturer": "Весна",
+        "size": 18.0,
+        "quantity": 1,
+        "price": 4290.0
+      },
+      {
+        "product": "Кроссовки детские «Звёздочка» экокожа",
+        "manufacturer": "Малыш-Спорт",
+        "size": 21.0,
+        "quantity": 2,
+        "price": 2190.0
+      },
+      {
+        "product": "Сандалии детские «Морячок» текстильные с фиксатором",
+        "manufacturer": "Карапуз",
+        "size": 28.0,
+        "quantity": 1,
+        "price": 1690.0
+      }
+    ],
+    "user_login": "aalekseev"
+  },
+  {
+    "number": 8,
+    "date": "2026-04-28",
+    "last_name": "Николаев",
+    "first_name": "Владимир",
+    "middle_name": "Иванович",
+    "items": [
+      {
+        "product": "Туфли из натуральной кожи",
+        "manufacturer": "Берестов",
+        "size": 44.0,
+        "quantity": 1,
+        "price": 25625.0
+      },
+      {
+        "product": "Кроссовки «Азимут Бег»",
+        "manufacturer": "Азимут",
+        "size": 40.0,
+        "quantity": 3,
+        "price": 7890.0
+      },
+      {
+        "product": "Кроссовки для бега «Драйв»",
+        "manufacturer": "Азимут",
+        "size": 43.0,
+        "quantity": 2,
+        "price": 6550.0
+      }
+    ],
+    "user_login": "vnikolaev"
+  },
+  {
+    "number": 9,
+    "date": "2026-05-05",
+    "last_name": "Смирнов",
+    "first_name": "Дмитрий",
+    "middle_name": "Владимирович",
+    "items": [
+      {
+        "product": "Кроссовки детские «Гонщик» экокожа",
+        "manufacturer": "Топ-Топ",
+        "size": 33.0,
+        "quantity": 1,
+        "price": 2490.0
+      },
+      {
+        "product": "Сапожки детские «Медвежонок» демисезонные непромокаемые",
+        "manufacturer": "Северята",
+        "size": 22.0,
+        "quantity": 2,
+        "price": 3190.0
+      }
+    ],
+    "user_login": "dsmirnov"
+  },
+  {
+    "number": 10,
+    "date": "2026-05-08",
+    "last_name": "Павлова",
+    "first_name": "Елена",
+    "middle_name": "Петровна",
+    "items": [
+      {
+        "product": "Туфли классические лодочки натуральная кожа",
+        "manufacturer": "Стиль и комфорт",
+        "size": 35.0,
+        "quantity": 1,
+        "price": 7550.0
+      },
+      {
+        "product": "Босоножки женские «Летний бриз»",
+        "manufacturer": "Модный силуэт",
+        "size": 37.0,
+        "quantity": 1,
+        "price": 7130.0
+      },
+      {
+        "product": "Демисезонные туфли натуральная кожа",
+        "manufacturer": "Модный силуэт",
+        "size": 36.0,
+        "quantity": 1,
+        "price": 12340.0
+      },
+      {
+        "product": "Кроссовки кожаные",
+        "manufacturer": "Стиль и комфорт",
+        "size": 35.0,
+        "quantity": 2,
+        "price": 8765.0
+      }
+    ],
+    "user_login": "epavlova"
+  }
+]

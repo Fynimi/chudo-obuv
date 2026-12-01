@@ -1,0 +1,182 @@
+[
+  {
+    "last_name": "Иванов",
+    "first_name": "Иван",
+    "middle_name": "Сергеевич",
+    "login": "isivanov",
+    "role": "admin",
+    "email": "isivanov@chudoobuv.ru",
+    "phone": "+7 900 000-00-01"
+  },
+  {
+    "last_name": "Петров",
+    "first_name": "Пётр",
+    "middle_name": "Алексеевич",
+    "login": "papetrov",
+    "role": "manager",
+    "email": "papetrov@chudoobuv.ru",
+    "phone": "+7 900 000-00-02"
+  },
+  {
+    "last_name": "Сидорова",
+    "first_name": "Анна",
+    "middle_name": "Дмитриевна",
+    "login": "asidorova",
+    "role": "user",
+    "email": "asidorova@chudoobuv.ru",
+    "phone": "+7 900 000-00-03"
+  },
+  {
+    "last_name": "Кузнецова",
+    "first_name": "Екатерина",
+    "middle_name": "Андреевна",
+    "login": "ekuznetsova",
+    "role": "manager",
+    "email": "ekuznetsova@chudoobuv.ru",
+    "phone": "+7 900 000-00-04"
+  },
+  {
+    "last_name": "Смирнов",
+    "first_name": "Дмитрий",
+    "middle_name": "Владимирович",
+    "login": "dsmirnov",
+    "role": "user",
+    "email": "dsmirnov@chudoobuv.ru",
+    "phone": "+7 900 000-00-05"
+  },
+  {
+    "last_name": "Попов",
+    "first_name": "Алексей",
+    "middle_name": "Николаевич",
+    "login": "apopov",
+    "role": "admin",
+    "email": "apopov@chudoobuv.ru",
+    "phone": "+7 900 000-00-06"
+  },
+  {
+    "last_name": "Васильева",
+    "first_name": "Ольга",
+    "middle_name": "Игоревна",
+    "login": "ovasileva",
+    "role": "user",
+    "email": "ovasileva@chudoobuv.ru",
+    "phone": "+7 900 000-00-07"
+  },
+  {
+    "last_name": "Соколов",
+    "first_name": "Павел",
+    "middle_name": "Викторович",
+    "login": "psokolov",
+    "role": "manager",
+    "email": "psokolov@chudoobuv.ru",
+    "phone": "+7 900 000-00-08"
+  },
+  {
+    "last_name": "Михайлова",
+    "first_name": "Татьяна",
+    "middle_name": "Юрьевна",
+    "login": "tmikhailova",
+    "role": "user",
+    "email": "tmikhailova@chudoobuv.ru",
+    "phone": "+7 900 000-00-09"
+  },
+  {
+    "last_name": "Новикова",
+    "first_name": "Наталья",
+    "middle_name": "Сергеевна",
+    "login": "nnovikova",
+    "role": "manager",
+    "email": "nnovikova@chudoobuv.ru",
+    "phone": "+7 900 000-00-10"
+  },
+  {
+    "last_name": "Фёдоров",
+    "first_name": "Андрей",
+    "middle_name": "Максимович",
+    "login": "afedorov",
+    "role": "admin",
+    "email": "afedorov@chudoobuv.ru",
+    "phone": "+7 900 000-00-11"
+  },
+  {
+    "last_name": "Морозов",
+    "first_name": "Сергей",
+    "middle_name": "Павлович",
+    "login": "smorozov",
+    "role": "user",
+    "email": "smorozov@chudoobuv.ru",
+    "phone": "+7 900 000-00-12"
+  },
+  {
+    "last_name": "Волкова",
+    "first_name": "Юлия",
+    "middle_name": "Александровна",
+    "login": "jvolkova",
+    "role": "manager",
+    "email": "jvolkova@chudoobuv.ru",
+    "phone": "+7 900 000-00-13"
+  },
+  {
+    "last_name": "Алексеев",
+    "first_name": "Артём",
+    "middle_name": "Евгеньевич",
+    "login": "aalekseev",
+    "role": "user",
+    "email": "aalekseev@chudoobuv.ru",
+    "phone": "+7 900 000-00-14"
+  },
+  {
+    "last_name": "Лебедева",
+    "first_name": "Ирина",
+    "middle_name": "Владимировна",
+    "login": "ilebedeva",
+    "role": "user",
+    "email": "ilebedeva@chudoobuv.ru",
+    "phone": "+7 900 000-00-15"
+  },
+  {
+    "last_name": "Егоров",
+    "first_name": "Никита",
+    "middle_name": "Денисович",
+    "login": "negorov",
+    "role": "manager",
+    "email": "negorov@chudoobuv.ru",
+    "phone": "+7 900 000-00-16"
+  },
+  {
+    "last_name": "Павлова",
+    "first_name": "Елена",
+    "middle_name": "Петровна",
+    "login": "epavlova",
+    "role": "user",
+    "email": "epavlova@chudoobuv.ru",
+    "phone": "+7 900 000-00-17"
+  },
+  {
+    "last_name": "Козлов",
+    "first_name": "Роман",
+    "middle_name": "Олегович",
+    "login": "rkozlov",
+    "role": "admin",
+    "email": "rkozlov@chudoobuv.ru",
+    "phone": "+7 900 000-00-18"
+  },
+  {
+    "last_name": "Степанова",
+    "first_name": "Виктория",
+    "middle_name": "Романовна",
+    "login": "vstepanova",
+    "role": "manager",
+    "email": "vstepanova@chudoobuv.ru",
+    "phone": "+7 900 000-00-19"
+  },
+  {
+    "last_name": "Николаев",
+    "first_name": "Владимир",
+    "middle_name": "Иванович",
+    "login": "vnikolaev",
+    "role": "user",
+    "email": "vnikolaev@chudoobuv.ru",
+    "phone": "+7 900 000-00-20"
+  }
+]
