@@ -1,0 +1,97 @@
+erDiagram
+    roles {
+        int id "PK"
+        varchar255 name
+    }
+    users {
+        int id "PK"
+        int role_id "FK"
+        varchar255 last_name
+        varchar255 first_name
+        varchar255 middle_name "nullable"
+        varchar255 login
+        varchar255 phone "nullable"
+        varchar255 email "nullable"
+        varchar255 password
+        varchar255 remember_token "nullable"
+        datetime created_at "nullable"
+        datetime updated_at "nullable"
+    }
+    categories {
+        int id "PK"
+        varchar255 name
+        datetime created_at "nullable"
+        datetime updated_at "nullable"
+    }
+    subcategories {
+        int id "PK"
+        int category_id "FK"
+        varchar255 name
+        datetime created_at "nullable"
+        datetime updated_at "nullable"
+    }
+    products {
+        int id "PK"
+        int category_id "FK"
+        int subcategory_id "FK"
+        varchar255 name
+        varchar255 manufacturer
+        varchar255 image "nullable"
+        text composition "nullable"
+        text description "nullable"
+        decimal102 price
+        datetime created_at "nullable"
+        datetime updated_at "nullable"
+    }
+    sizes {
+        int id "PK"
+        decimal102 value
+        datetime created_at "nullable"
+        datetime updated_at "nullable"
+    }
+    stock_items {
+        int id "PK"
+        int product_id "FK"
+        int size_id "FK"
+        int quantity
+        datetime created_at "nullable"
+        datetime updated_at "nullable"
+    }
+    orders {
+        int id "PK"
+        int number
+        date ordered_at
+        int user_id "FK, nullable"
+        varchar255 last_name
+        varchar255 first_name
+        varchar255 middle_name "nullable"
+        decimal102 total
+        datetime created_at "nullable"
+        datetime updated_at "nullable"
+    }
+    order_items {
+        int id "PK"
+        int order_id "FK"
+        int product_id "FK"
+        int size_id "FK"
+        int quantity
+        decimal102 unit_price
+        decimal102 line_total
+        datetime created_at "nullable"
+        datetime updated_at "nullable"
+    }
+    password_reset_tokens {
+        varchar255 email "PK"
+        varchar255 token
+        datetime created_at "nullable"
+    }
+    roles |o--o{ users : "role"
+    categories ||--o{ subcategories : "category"
+    subcategories |o--o{ products : "subcategory"
+    categories |o--o{ products : "category"
+    sizes |o--o{ stock_items : "size"
+    products ||--o{ stock_items : "product"
+    users |o--o{ orders : "user"
+    sizes |o--o{ order_items : "size"
+    products |o--o{ order_items : "product"
+    orders ||--o{ order_items : "order"

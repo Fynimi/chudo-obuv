@@ -1,0 +1,128 @@
+%% ============================================================
+%% ER-диаграмма БД интернет-магазина «Чудо Обувь» (Laravel + SQLite)
+%% Сгенерирована автоматически из реальной схемы database/database.sqlite
+%% Просмотр: https://www.plantuml.com/plantuml или VS Code (PlantUML)
+%% ============================================================
+@startuml ChudoObuvER
+left to right direction
+hide circle
+skinparam linetype ortho
+skinparam dpi 150
+skinparam entity {
+  BackgroundColor #FDF6E3
+  BorderColor #B58900
+}
+
+entity "roles" as roles {
+  id : int <<PK>>
+  name : varchar(255)
+}
+
+entity "users" as users {
+  id : int <<PK>>
+  role_id : int <<FK>>
+  last_name : varchar(255)
+  first_name : varchar(255)
+  middle_name : varchar(255) {nullable}
+  login : varchar(255)
+  phone : varchar(255) {nullable}
+  email : varchar(255) {nullable}
+  password : varchar(255)
+  remember_token : varchar(255) {nullable}
+  created_at : datetime {nullable}
+  updated_at : datetime {nullable}
+}
+
+entity "categories" as categories {
+  id : int <<PK>>
+  name : varchar(255)
+  created_at : datetime {nullable}
+  updated_at : datetime {nullable}
+}
+
+entity "subcategories" as subcategories {
+  id : int <<PK>>
+  category_id : int <<FK>>
+  name : varchar(255)
+  created_at : datetime {nullable}
+  updated_at : datetime {nullable}
+}
+
+entity "products" as products {
+  id : int <<PK>>
+  category_id : int <<FK>>
+  subcategory_id : int <<FK>>
+  name : varchar(255)
+  manufacturer : varchar(255)
+  image : varchar(255) {nullable}
+  composition : text {nullable}
+  description : text {nullable}
+  price : decimal(10,2)
+  created_at : datetime {nullable}
+  updated_at : datetime {nullable}
+}
+
+entity "sizes" as sizes {
+  id : int <<PK>>
+  value : decimal(10,2)
+  created_at : datetime {nullable}
+  updated_at : datetime {nullable}
+}
+
+entity "stock_items" as stock_items {
+  id : int <<PK>>
+  product_id : int <<FK>>
+  size_id : int <<FK>>
+  quantity : int
+  created_at : datetime {nullable}
+  updated_at : datetime {nullable}
+}
+
+entity "orders" as orders {
+  id : int <<PK>>
+  number : int
+  ordered_at : date
+  user_id : int <<FK>> {nullable}
+  last_name : varchar(255)
+  first_name : varchar(255)
+  middle_name : varchar(255) {nullable}
+  total : decimal(10,2)
+  created_at : datetime {nullable}
+  updated_at : datetime {nullable}
+}
+
+entity "order_items" as order_items {
+  id : int <<PK>>
+  order_id : int <<FK>>
+  product_id : int <<FK>>
+  size_id : int <<FK>>
+  quantity : int
+  unit_price : decimal(10,2)
+  line_total : decimal(10,2)
+  created_at : datetime {nullable}
+  updated_at : datetime {nullable}
+}
+
+entity "password_reset_tokens" as password_reset_tokens {
+  email : varchar(255) <<PK>>
+  token : varchar(255)
+  created_at : datetime {nullable}
+}
+
+roles }o--o| users : role_id → id
+categories }o--|| subcategories : category_id → id
+subcategories }o--o| products : subcategory_id → id
+categories }o--o| products : category_id → id
+sizes }o--o| stock_items : size_id → id
+products }o--|| stock_items : product_id → id
+users }o--o| orders : user_id → id
+sizes }o--o| order_items : size_id → id
+products }o--o| order_items : product_id → id
+orders }o--|| order_items : order_id → id
+
+legend right
+  |Связь|Мощность|
+  |}o--|||один ко многим, ON DELETE CASCADE|
+  |}o--o||один ко многим, RESTRICT / SET NULL|
+endlegend
+@enduml
