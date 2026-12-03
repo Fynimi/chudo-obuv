@@ -6,6 +6,11 @@
     <h1>Профиль</h1>
     <p><strong>{{ $user->fullName() }}</strong> — роль: {{ $user->role->name }}</p>
 
+    <p class="muted">
+        Товары для заказа добавляются в корзину:
+        <a href="{{ route('cart.index') }}">перейти в корзину ({{ count(session('cart', [])) }})</a>.
+    </p>
+
     <h2>Личные данные</h2>
 
     <form method="post" action="{{ route('profile.update') }}" class="form">

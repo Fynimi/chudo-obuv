@@ -14,6 +14,7 @@
             <h1>{{ $product->name }}</h1>
             <p class="muted">{{ $product->category->name }} / {{ $product->subcategory->name }}</p>
             <p class="muted">Производство: {{ $product->manufacturer }}</p>
+            <p><strong>Размерный ряд:</strong> {{ $product->sizeRange() ?? '—' }}</p>
             <p class="price">{{ number_format($product->price, 0, ',', ' ') }} ₽</p>
 
             @if ($product->isLowStock())

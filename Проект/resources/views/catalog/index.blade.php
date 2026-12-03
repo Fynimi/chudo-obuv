@@ -78,6 +78,7 @@
 
                 <p class="muted">{{ $product->category->name }} / {{ $product->subcategory->name }}</p>
                 <p class="muted">Производство: {{ $product->manufacturer }}</p>
+                <p class="muted">Размерный ряд: {{ $product->sizeRange() ?? '—' }}</p>
                 <p class="price">{{ number_format($product->price, 0, ',', ' ') }} ₽</p>
 
                 <p class="sizes">

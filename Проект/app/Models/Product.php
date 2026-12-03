@@ -44,6 +44,24 @@ class Product extends Model
         return (int) $this->stockItems->sum('quantity');
     }
 
+    public function sizeRange(): ?string
+    {
+        $labels = $this->stockItems
+            ->map(fn ($item) => $item->size->label())
+            ->unique()
+            ->sortBy(fn (string $label) => (float) $label)
+            ->values();
+
+        if ($labels->isEmpty()) {
+            return null;
+        }
+
+        $min = $labels->first();
+        $max = $labels->last();
+
+        return $min === $max ? $min : $min.'-'.$max;
+    }
+
     public function isLowStock(): bool
     {
         return $this->totalStock() <= 3;
